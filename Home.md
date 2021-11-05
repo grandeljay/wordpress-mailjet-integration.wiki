@@ -4,7 +4,7 @@ Welcome to the Mailjet for WordPress wiki!
 Here you can find a collection of 8hopefully) useful information regarding the Mailjet for WordPress plugin.
 
 # Why the `grandeljay-` prefix for the name?
-To avoid naming clashes with other WordPress plugins. A [mailjet-for-wordpress](https://plugins.svn.wordpress.org/mailjet-for-wordpress) plugin slug already exists. Since plugins don't have a vendor directory in WordPress (like composer does), I decided to prefix the plugin with my username in case I every decide to create and/or publish more plugins.
+To avoid naming clashes with other WordPress plugins. A [mailjet-for-wordpress](https://plugins.svn.wordpress.org/mailjet-for-wordpress) plugin slug already exists. Since plugins don't have a vendor directory in WordPress (like composer does), I decided to prefix the plugin with my username in case I ever decide to create and/or publish more plugins.
 
 # Why not make this a finished plugin for everybody?
 Because it's a lot of work. Most WordPress users seem to be spoilt. They expect a settings page and customization in a pretty user interface in the WordPress backend/admin area. I'm open for all that but for now I just want to focus on the functionality.
